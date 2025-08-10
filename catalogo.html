@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Patitas Felices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedorCatalogo">
+        <aside>
+            <header>
+                <h1> <a class="logo" href="/index.html">Patitas felices</a></h1>
+            </header>
+            <nav>
+                <ul class="menu">
+                    <li><button id="todos" class="boton-aside boton-categoria active">Todos los productos</button></li>
+                    <li><button id="perros" class="boton-aside boton-categoria">Alimento perros</button></li>
+                    <li><button id="gatos" class="boton-aside boton-categoria">Alimento gatos</button></li>
+                    <li><button id="compri-pipe" class="boton-aside boton-categoria">Comprimidos y pipetas</button></li>
+                    <li><a class="boton-aside" href="carrito.html">Carrito <span id="numerito">0</span></a></li>
+                </ul>
+            </nav>
+            <footer>
+                <p>© 2025 Patitas felices</p>
+            </footer>
+        </aside>
+        <main>
+            <h2 class="titulo">Todos los productos</h1>
+            <div id="contenedor-productos" class="contenedor-productos">
+            </div>
+        </main>
+    </div>
+    <script src="catalogo.js"></script>
+</body>
+</html>

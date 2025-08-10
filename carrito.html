@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+</head>
+<body>
+    <div class="contenedorCatalogo">
+        <aside>
+            <header>
+                <h1> <a class="logo" href="/index.html">Patitas felices</a></h1>
+            </header>
+            <nav>
+                <ul class="menu">
+                    <li><button class="boton-aside "> <a class="boton-aside" href="/catalogo.html">Volver a comprar</a></button></li>
+                    <li><a class="boton-aside active" href="">Carrito</a></li>
+                </ul>
+            </nav>
+            <footer>
+                <p>© 2025 Patitas felices</p>
+            </footer>
+        </aside>
+        <main>
+            <h2 class="titulo">Carrito</h1>
+                <div class="contenedor-carrito">
+                    <p id="carrito-vacio" class="carrito-vacio">Tu carrito esta vacio</p>
+                </div>
+            <div id="carrito-productos" class="carrito-productos disabled">
+            </div>
+
+            <div id="carrito-acciones" class="carrito-acciones disabled">
+                <div class="carrito-acciones-izquierda">
+                    <button class="carrito-accion-vaciar">Vaciar</button>
+                </div>
+                <div class="carrito-acciones-derecha">
+                        <div  class="carrito-accion-total">
+                            <p>Total:</p>
+                            <p id="total-del-carrito">$</p>
+                        </div>
+                        <button class="carrito-accion-comprar">Comprar ahora</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="carrito.js"></script>
+</body>
+</html>
